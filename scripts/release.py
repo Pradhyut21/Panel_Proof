@@ -47,6 +47,7 @@ PUBLIC_DOCUMENTATION_ASSETS = {
     "docs/assets/counterfactuals.png",
     "docs/assets/evidence-inspector.png",
     "docs/assets/run-reports-demo.png",
+    "docs/results/ai_precheck.json",
     "docs/results/dataset_audit.json",
     "docs/results/dataset_report.json",
     "docs/results/human_audit_status.json",

@@ -84,7 +84,7 @@ flowchart LR
 | Clean raster verification | **19 of 20** clean scenes recovered, with exact agreement on every recovery. Production verification targets clean renders. [Validation](docs/validation.md) |
 | Independent rules | Python and Rust agreed on **1,500 pump cases per rule**. [Solver parity](docs/validation.md#4-cross-implementation-parity) |
 | Dataset variation | Three layouts, two operating-state rules, and semantic and style-only pairs. The published v0.4 audit reports **1,002 answerable tasks** and **437 valid pairs**. [Dataset card](docs/dataset_card.md) |
-| Evaluation readiness | A **50-task** development cohort passed the matched C0/C1/C3 preflight. Authorized model runs and the independent human audit remain pending. [Evaluation status](docs/evaluation_results.md) |
+| Evaluation readiness | A **50-task** development cohort passed the matched C0/C1/C3 preflight. The AI precheck found more exact agreement on categorical answers than numeric answers. Authorized model runs and the independent human audit remain pending. [Evaluation status](docs/evaluation_results.md) · [AI precheck](docs/evaluation_results.md#ai-precheck) |
 | Application | Windows browser, Linux CI, macOS core, and Compose preview checks are documented. The **2:55** walkthrough records Factory generation, Arena scoring, and evidence reveal. [Submission handoff](submission/DELIVERABLE.md) |
 
 Dataset manifests pin encoded PNG bytes. Match the generation environment for an exact rebuild. When PNG hashes differ across environments, compare the decoded pixels separately. [Artifact hashes and decoded pixels](docs/reproducibility.md#artifact-hashes-and-decoded-pixels)

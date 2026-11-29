@@ -1,0 +1,19 @@
+{
+  "scope": "Automated agreement check on the blinded development pack",
+  "source": "Two AI-labeled worksheets supplied for the 50-task pack. Counts were recomputed with scripts/human_audit.py and checked against the supplied aggregate.",
+  "reference_answers_used": false,
+  "worksheet_tasks": 50,
+  "answerability_agreement": {
+    "compared": 50,
+    "matched": 50,
+    "both_valid": 50,
+    "cohen_kappa": null
+  },
+  "exact_answer_agreement": {
+    "compared": 50,
+    "matched": 27,
+    "percent": 54,
+    "categorical": {"compared": 26, "matched": 26},
+    "numeric": {"compared": 24, "matched": 1}
+  }
+}
